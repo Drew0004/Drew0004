@@ -10,7 +10,7 @@
             <img src="img/NuovoBannerLinkedin.png"alt=" Andrea Aliquò / Jr.Full Stack Web Developer && Graphic Designer">
             <h2>HI! &#128075; I'm Andrew!</h2>
             <p>
-                Da sempre appassionato di comunicazione, arte, design e tecnologia. Inizio con il diploma tecnico in Grafica all'ITIS "Panella-Vallauri" e proseguo con la laurea in Grafica d'arte all'Accademia di Belle Arti di Reggio Calabria (110 e lode), lavorando nel frattempo come graphic designer tra locandine, brand identity e stampa. Nel 2022 ottengo la certificazione UX del Georgia Tech e nel 2023 passo allo sviluppo con il corso intensivo Full Stack di Boolean (700 ore). Dal 2024 sono Web Developer in Heritage S.r.l., dove unisco design e codice: dal wireframe in Figma fino alla webapp in Angular.
+                Da sempre appassionato di comunicazione, arte, design e tecnologia. Dopo il diploma tecnico in grafica proseguo con la laurea in Grafica d'arte, lavorando nel frattempo come graphic designer tra locandine, brand identity e stampa. Approfondisco poi la UX con una certificazione dedicata e passo allo sviluppo web con un corso intensivo full stack. Oggi lavoro come web developer e unisco design e codice: dal wireframe in Figma fino alla webapp in Angular.
             </p>
             <p>
                 Front-end developer e graphic designer: realizzo siti web e webapp di ogni tipo, dall'interfaccia in Figma allo sviluppo in Angular e TypeScript, e progetto grafica per il digitale e per la stampa. Ho un background specifico nelle webapp per musei e beni culturali, e lavoro con attenzione ad accessibilità (WCAG 2.2 AA) e GDPR.
